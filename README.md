@@ -17,3 +17,33 @@ collection `admins` with a document whose ID is that UID (any field). Sign in ag
 ## Deploy to Vercel
 Import the GitHub repo, choose the Vite preset, add the four `VITE_FIREBASE_*`
 environment variables and deploy. Add the Vercel domain under Authentication > Settings > Authorized domains.
+
+
+# CampusLink
+
+CampusLink is a Student Hub web application for students to manage tasks, notes, and announcements in one place.
+
+## Group Members
+
+- Jhon Gimeno - Developer 1
+- Liane Rose Gracilla - Developer 2
+- Deseree Yanson - Project Manager
+- Edcin Chin Balagoza - Writer
+
+## Features
+
+- User Authentication with Firebase Auth
+- Task Management - Create, Read, Update, Delete
+- Notes and Announcements
+- Admin Dashboard
+- Responsive Design for Mobile and Desktop
+
+## Live Demo
+
+[Visit CampusLink](PASTE MO DITO YUNG VERCEL LINK MO)
+
+## Tech Stack
+
+- React + Vite + TypeScript
+- Firebase Auth + Firestore
+- Tailwind CSS
